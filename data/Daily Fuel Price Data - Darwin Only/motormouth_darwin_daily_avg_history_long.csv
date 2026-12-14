@@ -511,3 +511,5 @@ Date,CountryId,CityId,FuelId,FuelType,AveragePrice_CPL,Price_Dollars_Per_Litre,S
 2026-12-12,21,8,8,Unleaded,214.2,2.142,Darwin-Unleaded,MotorMouth,https://motormouth.com.au/api/MotorMouthApi/GetDailyAvgGraphData,2026-12-12,2026-12-12T20:01:41+00:00
 2026-12-13,21,8,18,Diesel,238.5,2.385,Darwin-Diesel,MotorMouth,https://motormouth.com.au/api/MotorMouthApi/GetDailyAvgGraphData,2026-12-13,2026-12-13T20:06:37+00:00
 2026-12-13,21,8,8,Unleaded,214.2,2.142,Darwin-Unleaded,MotorMouth,https://motormouth.com.au/api/MotorMouthApi/GetDailyAvgGraphData,2026-12-13,2026-12-13T20:06:37+00:00
+2026-12-14,21,8,18,Diesel,237.7,2.377,Darwin-Diesel,MotorMouth,https://motormouth.com.au/api/MotorMouthApi/GetDailyAvgGraphData,2026-12-14,2026-12-14T20:14:45+00:00
+2026-12-14,21,8,8,Unleaded,214.2,2.142,Darwin-Unleaded,MotorMouth,https://motormouth.com.au/api/MotorMouthApi/GetDailyAvgGraphData,2026-12-14,2026-12-14T20:14:45+00:00
